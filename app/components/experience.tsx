@@ -39,7 +39,7 @@ const experiences = [
     ],
   },
   {
-    company: "GoDigital",
+    company: "Bluzon",
     location: "Addis Ababa, Ethiopia · On-site",
     title: "Frontend / Backend Developer",
     period: "Aug 2024 – Jan 2025",
