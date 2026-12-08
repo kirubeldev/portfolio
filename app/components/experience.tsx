@@ -3,9 +3,22 @@ import React from "react";
 const experiences = [
   {
     company: "Kifiya Financial Technology PLC",
-    location: "Addis Ababa, Ethiopia",
-    title: "Front-End Engineer (Transitioning to Backend Developer – FastAPI)",
-    period: "September 2025 – Present",
+    location: "Addis Ababa, Ethiopia · On-site",
+    title: "Senior Frontend Engineer",
+    period: "Aug 2026 – Present · 5 mos",
+    description: [
+      "Promoted to Senior Frontend Engineer after contributing to production FinTech applications as a Front-End Engineer.",
+      "Build front-end features for financial platforms covering customer onboarding, KYC and identity verification, loan referral, loan collection, and management systems, using React.js, Next.js, and Tailwind CSS.",
+      "Contribute to Python and FastAPI backend development, including API endpoints for financial systems, alongside the backend team.",
+      "Integrate front-end applications with backend REST APIs and work with backend engineers on data flows for financial systems.",
+      "Collaborate with cross-functional teams to deliver performant, secure features for banking and financial-institution clients.",
+    ],
+  },
+  {
+    company: "Kifiya Financial Technology PLC",
+    location: "Addis Ababa, Ethiopia · On-site",
+    title: "Frontend Engineer / Transitioning to Backend Developer",
+    period: "Sep 2025 – Jul 2026 · 11 mos",
     description: [
       "Working as a Front-End Engineer while actively transitioning to a Backend Developer role using FastAPI.",
       "Collaborating with cross-functional teams to build and integrate backend services for FinTech applications, focusing on performance, scalability, and security.",
@@ -14,41 +27,50 @@ const experiences = [
     ],
   },
   {
-    company: "iCog ",
+    company: "iCog Labs",
     location: "Addis Ababa, Ethiopia",
     title: "Front-End Developer",
-    period: "February 2025 – September 2025",
+    period: "Feb 2025 – Sep 2025",
     description: [
-      "Specializing in React.js, Next.js, and Tailwind CSS to build responsive, high-performance web applications.",
-      "Collaborating with cross-functional teams to develop scalable solutions with a strong focus on performance optimization and UI/UX.",
-      "Implementing best coding practices, staying up-to-date with the latest front-end technologies, and contributing to innovative product features.",
-      "Assist front-end interns by guiding through a projects",
+      "Built responsive, high-performance web applications with React.js, Next.js, and Tailwind CSS.",
+      "Developed the front end of Leyu, an AI dataset platform for Ethiopian AI datasets.",
+      "Worked with cross-functional teams to deliver scalable solutions with a focus on performance optimization and UI/UX.",
+      "Mentored front-end interns through hands-on project guidance and applied best coding practices.",
     ],
   },
   {
-    company: "GoDigital / Bluzon",
-    location: "Addis Ababa, Ethiopia",
-    title: "Front-End / Back-End Developer",
-    period: "August 2024 – January 2025",
+    company: "GoDigital",
+    location: "Addis Ababa, Ethiopia · On-site",
+    title: "Frontend / Backend Developer",
+    period: "Aug 2024 – Jan 2025",
     description: [
-      "Served as a Front-End Web App Developer, building dynamic, user-centric applications using Next.js with a focus on server-side rendering and SEO optimization.",
-      "Integrated APIs and created interactive, responsive interfaces leveraging React.js as part of the Next.js framework.",
-      "Gained hands-on experience in full-stack development using the MERN stack (MongoDB, Express, React, Node.js), enhancing understanding of both front-end and back-end processes.",
-      "Collaborated with teams to implement innovative features, troubleshoot issues, and apply modern web development best practices.",
+      "Built user-centric web applications using Next.js and React.js, including server-side rendering and SEO optimization.",
+      "Integrated APIs and developed interactive, responsive interfaces.",
+      "Gained full-stack development experience with the MERN stack (MongoDB, Express.js, React.js, Node.js).",
+      "Assisted in developing an ERP system with API integration.",
+    ],
+  },
+  {
+    company: "Go Digital Technology",
+    location: "Ethiopia · On-site",
+    title: "Frontend / Backend Developer",
+    period: "Aug 2024 – Dec 2024",
+    description: [
+      "Worked on frontend and backend web development using Next.js and React.js.",
+      "Contributed to developing web application features and integrating backend APIs.",
     ],
   },
   {
     company: "Purpose Black",
     location: "Addis Ababa, Ethiopia",
     title: "Front-End Developer",
-    period: "March 2024 – August 2024",
+    period: "Mar 2024 – Aug 2024",
     description: [
-      "Focused on building high-performance web applications using Next.js and React.js.",
-      "Transformed design wireframes into functional, visually engaging interfaces while ensuring responsiveness across various devices.",
-      "Integrated APIs for seamless data flow and collaborated closely with backend teams to streamline development processes.",
-      "Prioritized clean, maintainable code and contributed to improving overall development workflow.",
+      "Turned wireframes into responsive, high-performance interfaces using Next.js and React.js.",
+      "Integrated APIs and collaborated with backend teams to streamline development.",
     ],
   },
+
 ];
 
 export default function Experience() {

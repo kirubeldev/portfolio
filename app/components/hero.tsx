@@ -15,11 +15,11 @@ export default function Hero() {
               Full-Stack Software Engineer
             </h2>
             <p className="text-gray-600 dark:text-gray-400 text-lg mb-8 leading-relaxed">
-              Results-driven Full-Stack Software Engineer with strong expertise in front-end development using React.js, Next.js, and Tailwind CSS, and growing backend experience with Node.js, Express, Python, FastAPI, Flask, and Django. Committed to clean code, performance optimization, and continuous learning.
+              Full-Stack Software Engineer with 4+ years of experience building production web applications, strongest in frontend development with React.js and Next.js and hands-on in backend development with Python (FastAPI) and Node.js. Currently at Kifiya Financial Technology PLC, delivering FinTech platforms for banks and financial institutions.
             </p>
             <div className="flex flex-wrap gap-4">
               <a
-                href="/kirubelresumek.docx"
+                href="/Kirubel-Menberu-Resume-cl.docx"
                 download
                 className="px-6 py-3 bg-blue-600  hover:bg-blue-700 text-white font-medium rounded-md transition-colors"
               >
